@@ -1,105 +1,39 @@
-<p align="center">
-  <img src="./assets/banner.png" alt="Franchesco Guissepe Stabile Casanova - Data Scientist, AI Engineer and Full Stack Developer" width="100%" />
-</p>
+<img src="./assets/zaragoza.svg" width="100%" alt="Franchesco Stabile · Datos e IA aplicada a la industria · Zaragoza, España">
 
-# Hola, soy Franchesco Stabile
+## Hola, soy Franchesco
 
-Soy **Data Scientist & AI Engineer** con base en Zaragoza, España. Combino desarrollo full stack, análisis de datos, Machine Learning y automatización con inteligencia artificial para crear soluciones útiles, medibles y escalables.
+En **Modisprem** combino el trabajo de maquinista con proyectos digitales. En fábrica, una pregunta tan sencilla como «¿quién ha recibido formación para esta máquina?» puede requerir revisar varios registros. Esa es la idea detrás de **Modisprem Learning Hub**, una aplicación web pensada para organizar la formación de los operarios y consultar su historial.
 
-Trabajo especialmente bien en proyectos donde hay procesos manuales, datos dispersos o necesidades reales de negocio que pueden mejorar con software, dashboards, pipelines de datos o automatizaciones con IA.
+También trabajo en la automatización de documentación interna con **Ollama y Claude**. Aquí comparto proyectos de mi formación en ciencia de datos e ingeniería de IA en **4Geeks Academy**, junto con prácticas de desarrollo web.
 
-## Qué puedo aportar
+## Cuatro proyectos que puedes explorar
 
-- Construcción de pipelines de datos, limpieza, análisis exploratorio y modelado predictivo.
-- Dashboards e indicadores para visualizar KPIs y apoyar la toma de decisiones.
-- Automatización de documentación y procesos internos con LLMs locales, Ollama y Claude/MCP.
-- Desarrollo de aplicaciones web con Python, Flask, React, HTML, CSS y JavaScript.
-- Visión práctica de industria, trazabilidad, formación operativa y mejora continua.
+<a href="https://github.com/Dragcessa1998/Proyecto-Final-4geeks-bioenerg-a-en-el-sector-agroalimentario"><img align="left" width="56" src="./assets/bioenergia.svg" alt=""></a>
 
-## Stack principal
+### [Bioenergía con FAOSTAT](https://github.com/Dragcessa1998/Proyecto-Final-4geeks-bioenerg-a-en-el-sector-agroalimentario)
 
-<p align="center">
-  <img src="./assets/tech-stack.png" alt="Tech stack: Python, SQL, Power BI, React, Flask, Machine Learning, Ollama and Claude MCP" width="100%" />
-</p>
+En mi proyecto final de ciencia de datos preparé un proceso que descarga datos públicos, los guarda en SQLite y entrena un modelo para estimar valores de bioenergía por país, año y producto. Los resultados se pueden explorar en Streamlit.
 
-**Lenguajes y desarrollo:** Python, JavaScript, React, HTML5, CSS3, Flask  
-**Datos y visualización:** Pandas, NumPy, SQL, SQLite, Power BI, Streamlit, Matplotlib  
-**Machine Learning:** Scikit-learn, XGBoost, EDA, Feature Engineering  
-**IA y automatización:** Ollama, LM Studio, Claude/MCP, Prompt Engineering, AI Automation  
-**Herramientas:** GitHub, Visual Studio Code, Claude Code, Codex, Antigravity  
-**Sistemas:** Windows, Linux, macOS, VMware, VPS
+<a href="https://github.com/Dragcessa1998/inventory-agent-loop"><img align="left" width="56" src="./assets/inventario.svg" alt=""></a>
 
-## Proyectos destacados
+### [Agente de inventario](https://github.com/Dragcessa1998/inventory-agent-loop)
 
-### FAOSTAT Bioenergía ML
+«Añade 4 kg de té y dime qué productos quedan por debajo de 10». Para responder, el agente registra la entrada mediante FastAPI y consulta las existencias actualizadas. Cada operación queda guardada en un archivo CSV.
 
-Modelo de Machine Learning para estimar bioenergía por país, año e ítem usando datos de FAOSTAT. Incluye ingesta, EDA, limpieza, transformación y entrenamiento de modelos predictivos.
+<a href="https://github.com/Dragcessa1998/streamloop-churn-tuning"><img align="left" width="56" src="./assets/streamloop.svg" alt=""></a>
 
-[Ver repositorio](https://github.com/Dragcessa1998/Proyecto-Final-4geeks-bioenerg-a-en-el-sector-agroalimentario)
+### [StreamLoop · Predicción de bajas](https://github.com/Dragcessa1998/streamloop-churn-tuning)
 
-### Modisprem Learning Hub
+¿Mejora un modelo al ajustar sus parámetros? Comparé un Random Forest inicial con dos etapas de búsqueda usando datos de clientes de telecomunicaciones. Reservé el conjunto de prueba para la evaluación final y documenté las métricas.
 
-PWA orientada a la gestión de formación industrial en fábrica. El objetivo es digitalizar, organizar y trazar la capacitación de operarios en producción.
+<a href="https://github.com/Dragcessa1998/nextjs-wanderlust-explorer"><img align="left" width="56" src="./assets/wanderlust.svg" alt=""></a>
 
-### Web Scraping Spotify
+### [Wanderlust Explorer](https://github.com/Dragcessa1998/nextjs-wanderlust-explorer)
 
-Extracción, limpieza y almacenamiento de datos musicales con Python, Pandas y SQLite para convertir información cruda en datos analizables.
+Construí un explorador de 100 experiencias con Next.js y TypeScript. Los filtros de ubicación y categoría se guardan en la URL para que puedas compartir una búsqueda y recuperar los mismos resultados.
 
-### Análisis World Bank
+## Contacto
 
-Obtención, limpieza y visualización de datos económicos del Banco Mundial para comparar indicadores, detectar tendencias y construir visualizaciones con Power BI.
+Me interesa colaborar en proyectos de formación industrial, análisis de datos y automatización. Si tienes un proceso manual que te gustaría simplificar, cuéntame cómo lo haces hoy.
 
-## Experiencia
-
-**Maquinista y Técnico de Proyectos Digitales - Modisprem S.A.**  
-Zaragoza | 09/2023 - Presente
-
-- Diseño de prompts y automatizaciones con Ollama y Claude/MCP.
-- Automatización de documentación y procesos industriales internos.
-- Mejora técnica de web corporativa, UX, SEO y posicionamiento.
-- Operación de maquinaria industrial Baumer para la fabricación de piezas destinadas a Volkswagen, BMW, Audi y Mercedes-Benz.
-
-**Técnico Informático - Measwind Renovable Services**  
-Zaragoza | 09/2022 - 07/2023
-
-- Diagnóstico y resolución de incidencias de hardware y software.
-- Configuración de redes, recuperación de datos y mantenimiento preventivo.
-- Apoyo técnico en entornos de energías renovables.
-
-## Formación y certificaciones
-
-- Bootcamp en AI Engineering - 4Geeks Academy España | 06/2026 - 01/2027
-- Bootcamp en Análisis y Ciencia de Datos - 4Geeks Academy España | 11/2025 - 05/2026
-- Grado Superior en Desarrollo de Aplicaciones Web - Océano Atlántico | 2024 - Presente
-- Máster en Programación Full Stack - Davante | 11/2025 - 05/2026
-- Data Science and Machine Learning - 4Geeks Academy España
-- Ciberseguridad e inteligencia artificial - Universidad San Jorge / Grupo San Valero
-- Digitalización con inteligencia artificial para pymes - Universidad San Jorge
-
-## En qué estoy enfocado ahora
-
-- AI Engineering aplicado a procesos reales.
-- Machine Learning con Python y Scikit-learn.
-- Dashboards y análisis de datos para negocio.
-- Automatizaciones con LLMs locales.
-- Aplicaciones web full stack y PWAs.
-
-
-
-## Trabajemos juntos
-
-Estoy abierto a colaborar en proyectos de **datos, IA aplicada, automatización, desarrollo web y soluciones para industria**. Si tienes una idea, un proceso que quieres mejorar o datos que necesitas convertir en decisiones, podemos hablar.
-
-<p align="center">
-  <img src="./assets/contact.png" alt="Contact Franchesco Stabile for collaboration, technology and data-driven opportunities" width="100%" />
-</p>
-
-- LinkedIn: [Franchesco Guissepe Stabile Casanova](https://www.linkedin.com/in/franchesco-guissepe-stabile-casanova-b67142207/)
-- GitHub: [Dragcessa1998](https://github.com/Dragcessa1998)
-- Email: [frangsc2022@gmail.com](mailto:frangsc2022@gmail.com)
-
----
-
-<p align="center">
-  Data Science | AI Engineering | Automation | Full Stack Development
-</p>
+[LinkedIn](https://www.linkedin.com/in/franchesco-guissepe-stabile-casanova-b67142207/) · [frangsc2022@gmail.com](mailto:frangsc2022@gmail.com)
