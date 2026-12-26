@@ -2,9 +2,23 @@
 
 ## Hola, soy Franchesco
 
-En **Modisprem** trabajé como maquinista y técnico de proyectos digitales. En fábrica, una pregunta tan sencilla como «¿quién ha recibido formación para esta máquina?» puede requerir revisar varios registros. Esa es la idea detrás de **Modisprem Learning Hub**, una aplicación web pensada para organizar la formación de los operarios y consultar su historial.
+## Experiencia
 
-Allí también trabajé en la automatización de documentación interna con **Ollama y Claude**. Aquí comparto proyectos de mi formación en ciencia de datos e ingeniería de IA en **4Geeks Academy**, junto con prácticas de desarrollo web.
+- **Datos en energías renovables** · actualidad.
+- **Consultoría de datos** · 2026. Procesos ETL en Python para unificar archivos Excel, modelos semánticos y paneles financieros en Power BI, e integración de datos de SAP.
+- **Industria** · etapa anterior. Maquinista y técnico de proyectos digitales: automatización de documentación interna con Ollama y Claude, flujos en n8n y una aplicación web pensada para organizar la formación de los operarios.
+
+## Formación
+
+- **4Geeks Academy**: ciencia de datos y machine learning, e ingeniería de IA (proyecto final en curso).
+- **MasterD**: Máster FullStack Developer, finalizado.
+- **Océano Atlántico**: módulos de Desarrollo de Aplicaciones Web, en curso.
+
+## Herramientas
+
+- **Datos:** Python, pandas, SQL, Power BI, DAX y Power Query
+- **Web:** React, Next.js, TypeScript, FastAPI y PostgreSQL
+- **IA y automatización:** Claude, Ollama y n8n
 
 ## Cuatro proyectos que puedes explorar
 
@@ -34,6 +48,6 @@ Construí un explorador de 100 experiencias con Next.js y TypeScript. Los filtro
 
 ## Contacto
 
-Me interesa colaborar en proyectos de formación industrial, análisis de datos y automatización. Si tienes un proceso manual que te gustaría simplificar, cuéntame cómo lo haces hoy.
+Me interesan el análisis de datos, la automatización y las energías renovables. Si quieres comentar alguno de estos proyectos o tienes un proceso manual que te gustaría simplificar, escríbeme.
 
 [LinkedIn](https://www.linkedin.com/in/franchesco-guissepe-stabile-casanova-b67142207/) · [frangsc2022@gmail.com](mailto:frangsc2022@gmail.com)
