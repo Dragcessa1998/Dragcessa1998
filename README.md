@@ -2,9 +2,9 @@
 
 ## Hola, soy Franchesco
 
-En **Modisprem** combino el trabajo de maquinista con proyectos digitales. En fábrica, una pregunta tan sencilla como «¿quién ha recibido formación para esta máquina?» puede requerir revisar varios registros. Esa es la idea detrás de **Modisprem Learning Hub**, una aplicación web pensada para organizar la formación de los operarios y consultar su historial.
+En **Modisprem** trabajé como maquinista y técnico de proyectos digitales. En fábrica, una pregunta tan sencilla como «¿quién ha recibido formación para esta máquina?» puede requerir revisar varios registros. Esa es la idea detrás de **Modisprem Learning Hub**, una aplicación web pensada para organizar la formación de los operarios y consultar su historial.
 
-También trabajo en la automatización de documentación interna con **Ollama y Claude**. Aquí comparto proyectos de mi formación en ciencia de datos e ingeniería de IA en **4Geeks Academy**, junto con prácticas de desarrollo web.
+Allí también trabajé en la automatización de documentación interna con **Ollama y Claude**. Aquí comparto proyectos de mi formación en ciencia de datos e ingeniería de IA en **4Geeks Academy**, junto con prácticas de desarrollo web.
 
 ## Cuatro proyectos que puedes explorar
 
