@@ -1,4 +1,4 @@
-<img src="./assets/zaragoza.svg" width="100%" alt="Franchesco Stabile · Datos e IA aplicada a la industria · Zaragoza, España">
+<img src="./assets/banner-naranja.png" width="100%" alt="Franchesco Stabile · Industria, datos e IA · Zaragoza, España">
 
 ## Hola, soy Franchesco
 
